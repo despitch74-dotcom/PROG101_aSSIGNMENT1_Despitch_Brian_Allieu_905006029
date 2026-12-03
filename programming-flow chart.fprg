@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="programming-flow chart"/>
+        <attribute name="authors" value="DESPITCH ALLIEU"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-10 09:50:55 PM"/>
+        <attribute name="created" value="REVTUElUQ0ggQUxMSUVVO0RFTEw7MjAyNi0xMC0xMDswNzozNTowMyBQTTsyNjM1"/>
+        <attribute name="edited" value="REVTUElUQ0ggQUxMSUVVO0RFTEw7MjAyNi0xMC0xMDswOTo1MDo1NSBQTTsxOzI3NDk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Hello! Welcome to Freetown International Hospital.&quot;" newline="True"/>
+            <output expression="&quot;Please follow the instructions and fill the registration form below&quot;" newline="True"/>
+            <output expression="&quot;Please enter your full name&quot;" newline="True"/>
+            <declare name="name, address, gender, Male, Female, condition, status, single, married, divorsed" type="String" array="False" size=""/>
+            <input variable="name"/>
+            <output expression="&quot;please enter your age&quot;" newline="True"/>
+            <declare name="age" type="Integer" array="False" size=""/>
+            <input variable="age"/>
+            <if expression="age &gt;= 30 and age &lt;= 59">
+                <then>
+                    <output expression="&quot;You are at the right place we are here for you!!!&quot;" newline="True"/>
+                    <output expression="&quot;Where do you live &quot;&amp; name" newline="True"/>
+                    <input variable="address"/>
+                    <output expression="&quot;Thank you &quot;&amp; name" newline="True"/>
+                    <output expression="&quot;Please state your gender&quot;" newline="True"/>
+                    <input variable="gender"/>
+                    <if expression="gender == &quot;male&quot; or gender == &quot;female&quot;">
+                        <then>
+                            <output expression="&quot;Thank you&quot;" newline="True"/>
+                            <output expression="&quot;Kindly state your condition and what's wrong with you&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <while expression="gender != &quot;male&quot; and gender != &quot;female&quot;">
+                                <output expression="&quot;Please enter a valid gender&quot;" newline="True"/>
+                                <input variable="gender"/>
+                            </while>
+                            <output expression="&quot;Thank you&quot;" newline="True"/>
+                            <output expression="&quot;Kindly state your condition and what's wrong with you&quot;" newline="True"/>
+                        </else>
+                    </if>
+                    <input variable="condition"/>
+                    <output expression="&quot;Thank you for the neccessary details &quot; &amp; name &amp; &quot; You have been scheduled to visit us at 13 LUMLEY BEACH ROAD Mondays to Fridays from 7am to 9pm at your convinient time&quot;" newline="True"/>
+                    <output expression="&quot;Are you single, married or divorsed?&quot;" newline="True"/>
+                    <input variable="status"/>
+                    <if expression="status == &quot;single&quot; or status == &quot;divorsed&quot;">
+                        <then>
+                            <output expression="&quot;Your assigned Doctor will be Dr.Despitch Allieu during your time at F.I.H&quot;" newline="True"/>
+                            <output expression="&quot;Thank you&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Are you married?&quot;" newline="True"/>
+                            <input variable="status"/>
+                            <if expression="status == &quot;yes&quot;">
+                                <then>
+                                    <output expression="&quot;Thank you&quot; &amp; &quot;Your assigned doctor will be Dr. Patrick Coker during your time at F.I.H&quot;" newline="True"/>
+                                    <output expression="&quot;Thank you&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Sorry that means you must be Single or Divorsed&quot;" newline="True"/>
+                                    <input variable="status"/>
+                                    <while expression="status != &quot;single&quot; and status != &quot;divorsed&quot;">
+                                        <output expression="&quot;TRY AGAIN LATER THANK YOU&quot;" newline="True"/>
+                                        <breakpoint expression="" always="True"/>
+                                    </while>
+                                    <output expression="&quot;Your assigned Doctor will be Dr.Despitch Allieu during your time at F.I.H&quot;" newline="True"/>
+                                    <output expression="&quot;Thank you&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <while expression="age &gt; 59 or age &lt; 30">
+                        <output expression="&quot;This is not the right place for you &quot; &amp; name &amp; &quot; I'll recommend you go to connaught hospital&quot;" newline="True"/>
+                        <breakpoint expression="" always="True"/>
+                    </while>
+                    <breakpoint expression="" always="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
